@@ -9,13 +9,13 @@
     "quick_stats": {
       "total_training_hours": 0.0,
       "total_training_formatted": "0s",
-      "total_activities": 3,
+      "total_activities": 4,
       "total_tss": 0
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-09T12:32:10.262305",
+    "last_updated": "2026-12-10T03:42:55.621847",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.74"
@@ -28,13 +28,13 @@
       "hrv": {
         "status": "unavailable",
         "value": null,
-        "baseline_7d": 119.7,
+        "baseline_7d": 115.7,
         "delta_pct": null
       },
       "rhr": {
         "status": "unavailable",
         "value": null,
-        "baseline_7d": 53.5,
+        "baseline_7d": 53.2,
         "delta_bpm": null
       },
       "sleep": {
@@ -56,7 +56,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": -0.8
+        "value": -4.4
       }
     },
     "signal_summary": {
@@ -79,7 +79,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-10-19",
-    "age_days": 51,
+    "age_days": 52,
     "total_months": 31,
     "history_confidence": "high"
   },
@@ -87,11 +87,11 @@
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
     "total_duration_decimal_hours": 0.0,
-    "total_activities": 3,
+    "total_activities": 4,
     "by_activity_type": {
       "Unknown": {
         "duration_decimal_hours": 0.0,
-        "count": 3,
+        "count": 4,
         "tss": 0,
         "distance_km": 0.0
       }
@@ -99,17 +99,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 11.83,
-      "atl": 12.58,
-      "tsb": -0.75,
-      "ramp_rate": -2.15,
+      "ctl": 11.55,
+      "atl": 15.98,
+      "tsb": -4.43,
+      "ramp_rate": -2.09,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
-      "eftp": 216.9,
-      "w_prime": 18041,
+      "eftp": 216.7,
+      "w_prime": 18023,
       "w_prime_kj": 18.0,
-      "p_max": 1051,
+      "p_max": 1050,
       "vo2max": null,
       "sports": {
         "cycling": {
@@ -140,7 +140,7 @@
     },
     "current_metrics": {
       "weight_kg": 66.678154,
-      "resting_hr": 54,
+      "resting_hr": 51,
       "hrv": null,
       "sleep_quality": null,
       "sleep_hours": null,
@@ -149,10 +149,10 @@
   },
   "derived_metrics": {
     "recovery_index": null,
-    "hrv_baseline_7d": 119.7,
-    "rhr_baseline_7d": 53.5,
-    "hrv_baseline_28d": 122.8,
-    "rhr_baseline_28d": 53.7,
+    "hrv_baseline_7d": 115.7,
+    "rhr_baseline_7d": 53.2,
+    "hrv_baseline_28d": 123.8,
+    "rhr_baseline_28d": 53.4,
     "latest_hrv": null,
     "latest_rhr": null,
     "acwr": null,
@@ -298,26 +298,60 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 216.9,
-    "w_prime": 18041,
+    "eftp": 216.7,
+    "w_prime": 18023,
     "w_prime_kj": 18.0,
-    "p_max": 1051,
+    "p_max": 1050,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-09T12:32:10.261502",
+    "calculation_timestamp": "2026-12-10T03:42:55.621196",
     "data_quality": {
       "hrv_data_points": 6,
       "rhr_data_points": 6,
-      "activities_7d": 3,
-      "activities_28d": 33,
+      "activities_7d": 4,
+      "activities_28d": 32,
       "planned_workouts_7d": 0,
       "ftp_history_days": {
-        "indoor": 276,
-        "outdoor": 276
+        "indoor": 277,
+        "outdoor": 277
       }
     }
   },
   "recent_activities": [
+    {
+      "id": "21292685249",
+      "date": "2026-12-09T19:29:00",
+      "type": "Unknown",
+      "name": "",
+      "duration_hours": 0.0,
+      "distance_km": 0.0,
+      "tss": null,
+      "intensity_factor": null,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "avg_cadence": null,
+      "avg_speed": null,
+      "max_speed": null,
+      "avg_pace": null,
+      "avg_temp": null,
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "work_kj": null,
+      "calories": null,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "feel": null,
+      "rpe": null,
+      "zone_distribution": null
+    },
     {
       "id": "21280249992",
       "date": "2026-12-08T17:46:00",
@@ -423,22 +457,6 @@
   ],
   "wellness_data": [
     {
-      "date": "2026-12-03",
-      "weight_kg": null,
-      "resting_hr": 53,
-      "hrv_rmssd": 124.22037,
-      "hrv_sdnn": null,
-      "sleep_hours": 9.0,
-      "sleep_formatted": "8h59m",
-      "sleep_quality": 1,
-      "sleep_score": 88.0,
-      "mental_energy": null,
-      "fatigue": null,
-      "soreness": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null
-    },
-    {
       "date": "2026-12-04",
       "weight_kg": null,
       "resting_hr": 54,
@@ -521,6 +539,22 @@
     {
       "date": "2026-12-09",
       "weight_kg": null,
+      "resting_hr": 51,
+      "hrv_rmssd": 100.26049,
+      "hrv_sdnn": null,
+      "sleep_hours": 8.12,
+      "sleep_formatted": "8h7m",
+      "sleep_quality": 2,
+      "sleep_score": 83.0,
+      "mental_energy": null,
+      "fatigue": null,
+      "soreness": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null
+    },
+    {
+      "date": "2026-12-10",
+      "weight_kg": null,
       "resting_hr": null,
       "hrv_rmssd": null,
       "hrv_sdnn": null,
@@ -560,9 +594,9 @@
     "total_training_hours": 0.0,
     "total_training_formatted": "0s",
     "total_tss": 0,
-    "activities_count": 3,
-    "avg_hrv": 119.7,
-    "avg_resting_hr": 53.5
+    "activities_count": 4,
+    "avg_hrv": 115.7,
+    "avg_resting_hr": 53.2
   },
   "race_calendar": {
     "next_race": null,
